@@ -10,17 +10,23 @@
 
 ## 起動方法
 * 使いたいMayaのバージョンのプラグインをダウンロードして、プラグインフォルダに入れてください。
+
+リポジトリはこちら
 https://github.com/MirageYM/Maya/tree/master/AlignPlaneManip/plugin
 * コンポーネントモードで頂点またはフェイスを選択後、コマンド
-> AlignPlaneCmd;
+`AlignPlaneCmd`
 を実行して下さい。
 
 ## マニピュレータの説明
 ![Fig1](https://raw.githubusercontent.com/MirageYM/Maya/master/AlignPlaneManip/AlignPlaneManip2.jpg)
-１．投影したい平面が半透明の平面として描画されます
-２．平面の位置を指定します
-３．投影したい向きを指定します
-４．投影面までのスケールを指定します。
+
+①投影したい平面が半透明の平面として描画されます
+
+②平面の位置を指定します
+
+③投影したい向きを指定します
+
+④投影面までのスケールを指定します。
 
 ## 制限事項等
 * 現在のバージョンではViewport2.0ではマニピュレーターが正しく描画されません。レガシービューポートを使用して下さい。
