@@ -34,7 +34,7 @@ https://github.com/MirageYM/Maya/tree/master/AlignPlaneManip/plugin
 
 ## ビルド方法
 premake5を使用しています。
-> premake5 --mayalocation="Mayaのインストール先" --mayaversion="2016" --platform=x64 vs2012
+`premake5 --mayalocation="Mayaのインストール先" --mayaversion="2016" --platform=x64 vs2012`
 でVisualStudioのプロジェクトファイルが生成されます。
 
 ## ライセンス
