@@ -35,7 +35,7 @@ SharedVertexModeを切り替える事で、フェイス頂点の法線を独立�
 
 ## ビルド方法
 premake5を使用しています。
-> premake5 --mayalocation="Mayaのインストール先" --mayaversion="2016" --platform=x64 vs2012
+`premake5 --mayalocation="Mayaのインストール先" --mayaversion="2016" --platform=x64 vs2012`
 でVisualStudioのプロジェクトファイルが生成されます。
 
 ## ライセンス
