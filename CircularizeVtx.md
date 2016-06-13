@@ -12,12 +12,16 @@
 https://github.com/MirageYM/Maya/tree/master/CircularizeVtx
 
 ## インストール方法
-* `CircularizeVtxCmd.py` `CircularizeVtxPM.py` ファイルをプラグインフォルダに入れてください。
+* `CircularizeVtxCmd.py` `CircularizeVtxPM.py` 
+をプラグインフォルダに入れてください。
 
 ## 起動方法
 * プラグインマネージャーから `CircularizeVtxCmd.py` をロードしてください。
+
 またはMELコマンド
+
 `loadPlugin( "CircularizeVtxCmd" )`
+
 を実行することでもロードできます。
 
 * コンポーネントモードで頂点、エッジ、またはフェイスを選択後、コマンド
