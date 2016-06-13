@@ -7,9 +7,13 @@
 ## 対応情報
 * 現在の版はWindowsでのみ、動作確認を行っています。
 
-## 開発リポジトリ
-* 最新版はこちらで取得可能です
+## ダウンロード、開発リポジトリ
+* リリースダウンロード
+https://github.com/MirageYM/Maya/releases
+
+* 開発ツリー
 https://github.com/MirageYM/Maya/tree/master/CircularizeVtx
+
 
 ## インストール方法
 * `CircularizeVtxCmd.py` `CircularizeVtxPM.py` 
