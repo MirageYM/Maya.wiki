@@ -18,6 +18,8 @@ https://github.com/MirageYM/Maya/tree/master/CircularizeVtx
 ## インストール方法
 * `CircularizeVtxCmd.py` `CircularizeVtxPM.py` 
 をプラグインフォルダに入れてください。
+* scriptsフォルダ内の`AECircularizeVtxNodeTemplate.mel`
+をスクリプトフォルダに入れてください。
 
 ## 起動方法
 * プラグインマネージャーから `CircularizeVtxCmd.py` をロードしてください。
